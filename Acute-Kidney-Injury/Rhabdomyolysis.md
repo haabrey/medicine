@@ -107,18 +107,18 @@ AKI is the most common systemic complication and drives most of the morbidity an
 
 #### Creatine kinase
 
-![](../attachments/creatine-kinase.png)
+![creatine-kinase](../../Attachments/creatine-kinase.png)
 
 - Phosphocreatine (PCr, also called creatine phosphate) is an energy reservoir that regenerates ATP on demand.
 - Mitochondrial CK: generates PCr from mitochondrial ATP and creatine imported from the cytosol.
 - Cytosolic CK: regenerates ATP from PCr at sites of use.
 
-![](../attachments/phosphocreatine-creatine-shuttle.png)
+![phosphocreatine-creatine-shuttle](../../Attachments/phosphocreatine-creatine-shuttle.png)
 
 - Phosphocreatine-creatine shuttle
 
 
-![](../attachments/creatine-creatinine.png)
+![creatine-creatinine](../../Attachments/creatine-creatinine.png)
 - Both creatine and phosphocreatine convert to creatinine through an irreversible, non-enzymatic cyclization (dehydration of creatine; loss of phosphate from PCr).
 
 In rhabdomyolysis:
@@ -143,7 +143,7 @@ In rhabdomyolysis:
 
 #### LDH
 
-![](../attachments/lactate-dehydrogenase.png)
+![lactate-dehydrogenase](../../Attachments/lactate-dehydrogenase.png)
 
 - Released from necrotic muscle; elevated but nonspecific.
 

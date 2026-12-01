@@ -6,5 +6,6 @@ Acute Kidney Injury
 - [Rhabdomyolysis](Acute-Kidney-Injury/Rhabdomyolysis.md)
 
 Fluids Electrolytes
-- [Hypokalemia](Fluid-Electrolytes/Hypokalemia.md)
+- Sodium: [Hypernatremia](Fluid-Electrolytes/Hypernatremia.md)
+- Potassium: [Hypokalemia](Fluid-Electrolytes/Hypokalemia.md)
 

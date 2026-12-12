@@ -63,3 +63,16 @@
 - **FIND-CKD (NDT 2014), ND-CKD not on ESA:** ferric carboxymaltose vs oral iron. Both effective; IV raised Hb faster and more often. https://academic.oup.com/ndt/article/29/11/2075/1807492
 - **REVOKE (Kidney Int 2015), ND-CKD:** IV iron sucrose vs oral ferrous sulfate. Stopped early for more serious adverse events (CV events, infection hospitalizations) with IV iron, a safety signal for IV iron in ND-CKD. https://doi.org/10.1038/ki.2015.163
 - **PIVOTAL (NEJM 2019), HD on ESA, n=2,141:** proactive iron sucrose 400 mg/month (held if ferritin >700 or TSAT ≥40%) vs reactive (given only if ferritin <200 or TSAT <20%). Proactive arm had less death/MI/stroke/HF hospitalization (HR 0.80), fewer transfusions, and lower ESA doses, with no increase in infections. This trial is the basis for KDIGO 2026 proactive IV iron in HD. https://www.nejm.org/doi/full/10.1056/nejmoa1810742
+
+## ESA
+
+**Retacrit**
+Dose:
+- Not on dialysis:
+- 50 to 100 units/kg every 1 to 2 weeks; typical initial regimens include 4,000 to 10,000 units once weekly or 10,000 to 20,000 units every other week
+- 2,000 Units/mL, 3,000 Units/mL, 4,000 Units/mL, 10,000 Units/mL, and 40,000 Units/mL in single-dose vials
+
+Adjustment:
+- If Hb does not increase by >1 g/dL after 4 weeks: Increase dose by 25%
+- If Hb increases by >1 g/dL in any 2-week period or >2 g/dL in any 4-week period: Reduce dose by 25% to 50% or hold therapy
+- Stop if Hgb >10

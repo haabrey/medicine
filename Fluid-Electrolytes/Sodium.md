@@ -19,3 +19,6 @@ Sodium Content
 | 1 liter of NaCl 3%                                             | 30 g          | 11.7 g       | 513 mEq                            |
 | 1 bottle of La Choy soy sauce (300 mL)                         | 47 g          | 18.4 g       | 800 mEq (2666 mEq/L ≈ NaCl 16%)    |
 | 1 bottle Kikkoman soy sauce (15 fl oz) 73.2 g 28.8 g 1,255 mEq |               |              |                                    |
+
+
+https://dardel.info/IX/other_info/sea_water.html

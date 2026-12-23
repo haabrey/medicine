@@ -9,7 +9,6 @@
     - 2% extracellular (~60 mEq)
 
 
-
 ## Renal K handling
 
 - Filtered K is largely reabsorbed in the proximal tubule and loop of Henle; only ~10% of the filtered load reaches the distal nephron

@@ -1,9 +1,11 @@
 # Sodium - Fun Facts
 
+Go to 
+- [Hypernatremia](Hypernatremia.md)
 
-Sodium Content
+## Sodium Content
 
-(1 g of Na = 44 mEq of Na)
+1 g of Na = 44 mEq of Na
 
 |                                                                |               |              |                                    |
 | -------------------------------------------------------------- | ------------- | ------------ | ---------------------------------- |
